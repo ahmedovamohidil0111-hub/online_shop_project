@@ -9,7 +9,7 @@ const config = {
   user: process.env.DB_USER || 'root',
   password: process.env.DB_PASSWORD || ''
 };
-const DB_NAME = process.env.DB_NAME || 'online_store';
+const DB_NAME = process.env.DB_NAME || 'online_shopping';
 
 const db = mysql.createPool({
   ...config,
