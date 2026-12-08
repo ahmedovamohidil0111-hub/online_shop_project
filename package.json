@@ -1,0 +1,14 @@
+{
+  "name": "online_shop_database",
+  "version": "1.0.0",
+  "description": "SHOPIFY online do'koni: MySQL ma'lumotlar bazasi qismi",
+  "main": "db.js",
+  "scripts": {
+    "db:init": "node -e \"require('./db').initDatabase().then(() => { console.log('Baza tayyor'); process.exit(0); }).catch((e) => { console.error('Xato:', e.code || e.message); process.exit(1); })\""
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.26.1"
+  }
+}
